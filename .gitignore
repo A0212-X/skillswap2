@@ -1,0 +1,16 @@
+# macOS / OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel
+
+# Node / Logs / Env
+node_modules/
+*.log
+.env
+.env.*
+
+# Editors
+.vscode/
+.idea/
